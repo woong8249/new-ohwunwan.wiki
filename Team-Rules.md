@@ -83,7 +83,7 @@ hotfix | 출시 버전에서 발생한 버그를 수정 하는 브랜치
 
 <img width="670" alt="스크린샷 2022-11-28 20 33 03" src="https://user-images.githubusercontent.com/77775371/204267721-19501ac2-8ead-4cf2-913b-a68993bda8a7.png">
 
-
+[refer](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
 
 
