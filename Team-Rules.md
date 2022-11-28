@@ -13,14 +13,17 @@
 <br>
 
 # 2️⃣ Code Convention
+### 1) Front End
 
+<br>
 
+### 2) Back End
 
 <br>
 
 # 3️⃣ Module version
-- npm(v8.5.5)
-- node(v16.15.0)
+### 1) npm(v8.15.0)
+### 2)node(v16.17.0)
 
 <br>
 
@@ -76,25 +79,10 @@ hotfix | 출시 버전에서 발생한 버그를 수정 하는 브랜치
 <br>
 
 
-## 3. Pull Request template
-### 1) pull request 제목예시
-[BackEnd] Update server dir/ 황지웅 /2022-05-31
-### 2) 변경사항 작성
-1. 
-2. 
-3. 
-### 3) 단어 목록
-|단어|내용|
-|:-:|:-|
-|Add|코드나 테스트, 예제, 문서 등의 추가|
-|Fix|올바르지 않은 동작을 수정|
-|Update|개정이나 버전 업데이트, FIX와는 달리 UPDATE는 잘못된 것을 바로잡는 것이 아님|
-|Set|변수 값을 변경하는 등의 작은 수정|
-|Move|코드의 이동|
-|Rename|이름 변경|  
-|Remove|코드의 삭제|
+## 3. Flow
 
-## 4. flow
+<img width="670" alt="스크린샷 2022-11-28 20 33 03" src="https://user-images.githubusercontent.com/77775371/204267721-19501ac2-8ead-4cf2-913b-a68993bda8a7.png">
+
 
 
 
